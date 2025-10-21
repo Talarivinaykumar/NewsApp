@@ -1,50 +1,124 @@
-# Welcome to your Expo app 👋
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+# 🗞️ NewsApp
 
-## Get started
+A modern and responsive **News Application** built with **React Native**, **Expo**, and **TypeScript/JavaScript**.  
+It provides real-time news updates, category-based filtering, and smooth mobile UI using modern React Native components.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## 🚀 Features
 
-2. Start the app
+- 📰 Fetches real-time news articles using a public News API  
+- 🧭 Category-based and source-based filtering  
+- 🔍 Search functionality for finding specific news topics  
+- 💬 Detailed article view with images, titles, and descriptions  
+- 🎨 Clean, mobile-friendly UI built using Expo components  
+- ⚡ Fast performance and smooth navigation  
+- 📱 Works seamlessly on both Android and iOS
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## 🧠 Tech Stack
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+| Layer | Technology Used |
+|-------|-----------------|
+| Framework | [React Native](https://reactnative.dev/) |
+| Platform | [Expo](https://expo.dev/) |
+| Languages | TypeScript & JavaScript |
+| State Management | React Hooks / Context API |
+| API Integration | REST API (e.g., NewsAPI.org or Inshorts API) |
+| UI Components | React Native Elements / Expo Image / FlatList |
+| Navigation | React Navigation |
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## 🛠️ Installation & Setup
 
-When you're ready, run:
+### 1. Clone the Repository
+```bash
+git clone https://github.com/Talarivinaykumar/NewsApp.git
+cd NewsApp
+````
+
+### 2. Install Dependencies
 
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+```
 
-## Learn more
+### 3. Run the App
 
-To learn more about developing your project with Expo, look at the following resources:
+```bash
+npx expo start
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Then scan the QR code in the Expo Go app (Android/iOS) or run it in an emulator.
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## 🧩 Folder Structure
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```
+NewsApp/
+│
+├── assets/              # App assets (images, icons, fonts)
+├── components/          # Reusable components (NewsCard, Header, etc.)
+├── screens/             # App screens (Home, Discover, Article)
+├── context/             # Context API / State Management
+├── api/                 # API configuration and service calls
+├── App.tsx / App.js     # Entry point of the app
+├── package.json         # Project metadata and dependencies
+└── README.md            # Documentation file
+```
+
+---
+
+## 🔑 API Integration
+
+To fetch live news data, create a `.env` file in your root directory and add your API key (example with NewsAPI):
+
+```
+NEWS_API_KEY=https://saurav.tech/NewsAPI/
+```
+
+Use it in your code:
+
+```js
+const url = `https://newsapi.org/v2/top-headlines?country=in&apiKey=${process.env.NEWS_API_KEY}`;
+```
+
+---
+
+## 📸 Screenshots
+
+| Home Screen                          | Article Screen                             | Categories                                       |
+| ------------------------------------ | ------------------------------------------ | ------------------------------------------------ |
+| ![Home](assets/screenshots/home.png) | ![Article](assets/screenshots/article.png) | ![Categories](assets/screenshots/categories.png) |
+
+---
+
+## 🧑‍💻 Author
+
+**Talari Vinay Kumar**
+📧 [[talarivinaykumar2233@gmail.com.com](mailto:talarivinaykumar2233@gmail.com.com)]
+💼 [LinkedIn Profile]([https://www.linkedin.com/in/your-profile](https://www.linkedin.com/in/vinay-kumar-talari-/))
+
+---
+
+## 💬 Feedback
+
+If you find a bug or have suggestions for improvement, feel free to open an issue or submit a pull request.
+
+---
+
+## 🪪 License
+
+This project is licensed under the [MIT License](LICENSE).
+
+---
+
+> Made with ❤️ using React Native, Expo, and TypeScript.
+
+```
